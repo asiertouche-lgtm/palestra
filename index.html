@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#000000"/>
+  <meta name="description" content="Maniago Fitness OS — Premium gym tech prototype"/>
+  <title>Maniago Fitness OS</title>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="desktop-bg"></div>
+
+  <main class="layout">
+    <section class="phone" aria-label="Maniago Fitness mobile app prototype">
+      <div class="status">
+        <span>9:41</span>
+        <span>5G ▰</span>
+      </div>
+
+      <!-- ONBOARDING -->
+      <section class="screen active" id="onboarding">
+        <header class="topbar">
+          <div>
+            <div class="brand">Maniago Fitness OS</div>
+            <div class="caption">Premium training platform</div>
+          </div>
+          <div class="avatar">M</div>
+        </header>
+
+        <div class="hero hero-onboarding">
+          <div class="hero-content">
+            <div class="pill"><span></span> New experience</div>
+            <h1>Train<br/>Smarter.</h1>
+            <p>Un sistema completo per palestra, coach, schede, performance e progressi.</p>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <h2>Scegli il tuo obiettivo</h2>
+          <small>Step 1/3</small>
+        </div>
+
+        <button class="choice active" data-choice>
+          <strong>Forza & massa</strong>
+          <span>Progressione carichi, volume e recuperi.</span>
+        </button>
+        <button class="choice" data-choice>
+          <strong>Dimagrimento</strong>
+          <span>Costanza, cardio e sessioni metaboliche.</span>
+        </button>
+        <button class="choice" data-choice>
+          <strong>Performance</strong>
+          <span>Analytics, PR e intensità avanzata.</span>
+        </button>
+
+        <button class="primary" data-go="home">Entra nella demo</button>
+      </section>
+
+      <!-- HOME -->
+      <section class="screen" id="home">
+        <header class="topbar">
+          <div>
+            <div class="brand">Maniago Fitness</div>
+            <div class="caption">Ciao Luca · Training experience</div>
+          </div>
+          <div class="avatar">L</div>
+        </header>
+
+        <div class="hero">
+          <div class="hero-content">
+            <div class="pill"><span></span> Sessione pronta</div>
+            <h1>Upper Body<br/>Strength</h1>
+            <p>52 min · 11 esercizi · programma forza personalizzato.</p>
+            <button class="primary hero-btn" data-go="workout">Inizia allenamento</button>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><strong>78kg</strong><span>Peso</span></div>
+          <div class="metric"><strong>92%</strong><span>Costanza</span></div>
+          <div class="metric"><strong>34</strong><span>Sessioni</span></div>
+        </div>
+
+        <div class="section-title">
+          <h2>Programma</h2>
+          <button class="text-btn" data-go="calendar">Calendario</button>
+        </div>
+
+        <div class="week">
+          <button class="day active"><b>L</b><span>Upper</span></button>
+          <button class="day"><b>M</b><span>Rest</span></button>
+          <button class="day active"><b>M</b><span>Lower</span></button>
+          <button class="day"><b>G</b><span>Rest</span></button>
+          <button class="day active"><b>V</b><span>Full</span></button>
+          <button class="day"><b>S</b><span>Cardio</span></button>
+          <button class="day"><b>D</b><span>Rest</span></button>
+        </div>
+
+        <div class="section-title">
+          <h2>Performance</h2>
+          <button class="text-btn" data-go="progress">Dettagli</button>
+        </div>
+
+        <article class="panel">
+          <div class="ring-wrap">
+            <div class="ring" style="--value:82"><div><strong>82%</strong><span>week</span></div></div>
+            <div>
+              <h3>Obiettivo settimanale</h3>
+              <p>3 allenamenti completati su 4. Ritmo ottimo.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- WORKOUT -->
+      <section class="screen" id="workout">
+        <header class="topbar">
+          <div>
+            <div class="brand">Workout</div>
+            <div class="caption">Upper Body Strength</div>
+          </div>
+          <button class="round-btn" data-go="home">⌂</button>
+        </header>
+
+        <article class="panel intro">
+          <h1>Allenamento<br/>di oggi</h1>
+          <p>Immagini grandi, dati essenziali e modalità guidata per ogni esercizio.</p>
+        </article>
+
+        <div class="exercise" data-exercise="Bench Press" data-sets="4 sets × 8 reps" data-weight="75kg" data-rest="90 sec" data-img="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=88">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=88" alt="Bench Press"/>
+          <div class="exercise-body">
+            <div>
+              <h3>Bench Press</h3>
+              <p>4 sets × 8 reps · 90 sec recovery</p>
+            </div>
+            <span class="tag">75kg</span>
+          </div>
+        </div>
+
+        <div class="exercise" data-exercise="Chest Press" data-sets="3 sets × 12 reps" data-weight="55kg" data-rest="60 sec" data-img="https://images.unsplash.com/photo-1598971639058-fab3c3109a00?auto=format&fit=crop&w=1200&q=88">
+          <img src="https://images.unsplash.com/photo-1598971639058-fab3c3109a00?auto=format&fit=crop&w=900&q=88" alt="Chest Press"/>
+          <div class="exercise-body">
+            <div>
+              <h3>Chest Press</h3>
+              <p>3 sets × 12 reps · 60 sec recovery</p>
+            </div>
+            <span class="tag">55kg</span>
+          </div>
+        </div>
+
+        <div class="exercise" data-exercise="Cable Fly" data-sets="3 sets × 15 reps" data-weight="20kg" data-rest="45 sec" data-img="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=1200&q=88">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=900&q=88" alt="Cable Fly"/>
+          <div class="exercise-body">
+            <div>
+              <h3>Cable Fly</h3>
+              <p>3 sets × 15 reps · 45 sec recovery</p>
+            </div>
+            <span class="tag">20kg</span>
+          </div>
+        </div>
+
+        <div class="exercise" data-exercise="Shoulder Press" data-sets="3 sets × 10 reps" data-weight="32kg" data-rest="75 sec" data-img="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=88">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=88" alt="Shoulder Press"/>
+          <div class="exercise-body">
+            <div>
+              <h3>Shoulder Press</h3>
+              <p>3 sets × 10 reps · 75 sec recovery</p>
+            </div>
+            <span class="tag">32kg</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXERCISE DETAIL -->
+      <section class="screen" id="exercise">
+        <header class="topbar">
+          <div>
+            <div class="brand">Esercizio</div>
+            <div class="caption">Set 1 di 4</div>
+          </div>
+          <button class="round-btn" data-go="workout">←</button>
+        </header>
+
+        <div class="detail-image" id="detailImage"></div>
+
+        <article class="panel">
+          <h1 id="detailName">Bench Press</h1>
+          <p id="detailMeta">4 sets × 8 reps · 90 sec recovery</p>
+
+          <div class="chips">
+            <span>Chest</span>
+            <span>Triceps</span>
+            <span>Shoulders</span>
+          </div>
+
+          <div class="input-grid">
+            <div class="input-card">
+              <span>Peso</span>
+              <strong id="detailWeight">75kg</strong>
+            </div>
+            <div class="input-card">
+              <span>Ripetizioni</span>
+              <strong>8</strong>
+            </div>
+          </div>
+
+          <button class="primary" id="completeSet">Completa serie</button>
+          <button class="secondary" data-go="summary">Fine workout</button>
+        </article>
+
+        <article class="timer-card" id="timerCard">
+          <span>Recovery</span>
+          <strong id="timer">01:30</strong>
+        </article>
+      </section>
+
+      <!-- SUMMARY -->
+      <section class="screen" id="summary">
+        <header class="topbar">
+          <div>
+            <div class="brand">Workout Recap</div>
+            <div class="caption">Sessione completata</div>
+          </div>
+          <div class="avatar">✓</div>
+        </header>
+
+        <article class="panel intro">
+          <h1>Workout<br/>Complete</h1>
+          <p>Dati salvati. Il coach potrà vedere volume, carichi e costanza.</p>
+        </article>
+
+        <div class="summary-row"><span>Durata</span><strong>51:42</strong></div>
+        <div class="summary-row"><span>Volume totale</span><strong>8.420 kg</strong></div>
+        <div class="summary-row"><span>Serie completate</span><strong>31 / 33</strong></div>
+        <div class="summary-row"><span>Nuovo record</span><strong class="accent">Bench +2.5kg</strong></div>
+
+        <button class="primary" data-go="progress">Vedi progressi</button>
+      </section>
+
+      <!-- CALENDAR -->
+      <section class="screen" id="calendar">
+        <header class="topbar">
+          <div>
+            <div class="brand">Calendario</div>
+            <div class="caption">Programmazione settimanale</div>
+          </div>
+          <button class="round-btn" data-go="home">←</button>
+        </header>
+
+        <article class="panel intro">
+          <h1>Training<br/>Week</h1>
+          <p>Lunedì, mercoledì e venerdì sono programmati dal coach.</p>
+        </article>
+
+        <div class="week">
+          <button class="day active"><b>L</b><span>Upper</span></button>
+          <button class="day"><b>M</b><span>Rest</span></button>
+          <button class="day active"><b>M</b><span>Lower</span></button>
+          <button class="day"><b>G</b><span>Rest</span></button>
+          <button class="day active"><b>V</b><span>Full</span></button>
+          <button class="day"><b>S</b><span>Cardio</span></button>
+          <button class="day"><b>D</b><span>Rest</span></button>
+        </div>
+
+        <div class="section-title"><h2>Prossime sessioni</h2></div>
+        <article class="panel"><h3>Mercoledì · Lower Strength</h3><p>Gambe, glutei e core · 58 min</p></article>
+        <article class="panel"><h3>Venerdì · Full Body</h3><p>Sessione completa · 62 min</p></article>
+      </section>
+
+      <!-- PROGRESS -->
+      <section class="screen" id="progress">
+        <header class="topbar">
+          <div>
+            <div class="brand">Progressi</div>
+            <div class="caption">Performance analytics</div>
+          </div>
+          <button class="round-btn" data-go="home">⌂</button>
+        </header>
+
+        <article class="panel">
+          <div class="ring-wrap">
+            <div class="ring" style="--value:88"><div><strong>88</strong><span>score</span></div></div>
+            <div>
+              <h2>Strength Score</h2>
+              <p>In crescita rispetto alle ultime 4 settimane.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel progress-item">
+          <div><h3>Bench Press</h3><p>60kg → 75kg</p></div>
+          <div class="bar"><span style="width:78%"></span></div>
+        </article>
+
+        <article class="panel progress-item">
+          <div><h3>Peso corporeo</h3><p>82kg → 78kg</p></div>
+          <div class="bar"><span style="width:65%"></span></div>
+        </article>
+
+        <article class="panel progress-item">
+          <div><h3>Costanza</h3><p>92% nelle ultime 4 settimane</p></div>
+          <div class="bar"><span style="width:92%"></span></div>
+        </article>
+      </section>
+
+      <!-- COACH -->
+      <section class="screen" id="coach">
+        <header class="topbar">
+          <div>
+            <div class="brand">Coach Dashboard</div>
+            <div class="caption">Area istruttore</div>
+          </div>
+          <div class="avatar">C</div>
+        </header>
+
+        <article class="panel intro">
+          <h1>Coach<br/>Control</h1>
+          <p>Gestione utenti, schede, progressi e aggiornamenti dal pannello istruttore.</p>
+        </article>
+
+        <div class="coach-grid">
+          <div class="coach-kpi"><strong>48</strong><span>Clienti attivi</span></div>
+          <div class="coach-kpi"><strong>12</strong><span>Schede da aggiornare</span></div>
+          <div class="coach-kpi"><strong>87%</strong><span>Costanza media</span></div>
+          <div class="coach-kpi"><strong>6</strong><span>Nuovi iscritti</span></div>
+        </div>
+
+        <div class="section-title">
+          <h2>Clienti</h2>
+          <button class="text-btn" data-go="editor">Editor scheda</button>
+        </div>
+
+        <button class="client" data-go="client">
+          <span class="client-avatar">L</span>
+          <span><strong>Luca Rossi</strong><small>Upper Strength · 92%</small></span>
+          <em>Open</em>
+        </button>
+        <button class="client">
+          <span class="client-avatar">A</span>
+          <span><strong>Anna B.</strong><small>Lower Strength · 76%</small></span>
+          <em>Open</em>
+        </button>
+        <button class="client">
+          <span class="client-avatar">M</span>
+          <span><strong>Marco D.</strong><small>Fat Loss · nuovo</small></span>
+          <em>Open</em>
+        </button>
+      </section>
+
+      <!-- CLIENT -->
+      <section class="screen" id="client">
+        <header class="topbar">
+          <div>
+            <div class="brand">Cliente</div>
+            <div class="caption">Luca Rossi</div>
+          </div>
+          <button class="round-btn" data-go="coach">←</button>
+        </header>
+
+        <div class="profile-head compact">
+          <div class="profile-avatar">L</div>
+          <h1>Luca Rossi</h1>
+          <p>Upper Strength · massa muscolare · 92% costanza</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><strong>8.4k</strong><span>Volume</span></div>
+          <div class="metric"><strong>75kg</strong><span>Bench</span></div>
+          <div class="metric"><strong>3/4</strong><span>Week</span></div>
+        </div>
+
+        <article class="panel">
+          <h2>Note coach</h2>
+          <p>Ottima progressione. Aumentare panca di 2.5kg nella prossima scheda se mantiene tecnica pulita.</p>
+          <button class="primary" data-go="editor">Modifica scheda</button>
+        </article>
+      </section>
+
+      <!-- EDITOR -->
+      <section class="screen" id="editor">
+        <header class="topbar">
+          <div>
+            <div class="brand">Editor Scheda</div>
+            <div class="caption">Coach workspace</div>
+          </div>
+          <button class="round-btn" data-go="coach">←</button>
+        </header>
+
+        <article class="panel intro">
+          <h1>Upper<br/>Strength</h1>
+          <p>Modifica ordine, esercizi, serie, ripetizioni, carichi e recuperi.</p>
+          <button class="primary">Salva modifiche</button>
+        </article>
+
+        <div class="editor-row"><span><strong>Bench Press</strong><small>4 × 8 · 90 sec · 75kg</small></span><b>⋮⋮</b></div>
+        <div class="editor-row"><span><strong>Chest Press</strong><small>3 × 12 · 60 sec · 55kg</small></span><b>⋮⋮</b></div>
+        <div class="editor-row"><span><strong>Cable Fly</strong><small>3 × 15 · 45 sec · 20kg</small></span><b>⋮⋮</b></div>
+        <button class="secondary">+ Aggiungi esercizio</button>
+      </section>
+
+      <!-- PROFILE -->
+      <section class="screen" id="profile">
+        <header class="topbar">
+          <div>
+            <div class="brand">Profilo</div>
+            <div class="caption">Account e abbonamento</div>
+          </div>
+          <div class="avatar">L</div>
+        </header>
+
+        <div class="profile-head">
+          <div class="profile-avatar">L</div>
+          <h1>Luca Rossi</h1>
+          <p>Obiettivo: massa muscolare</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><strong>78kg</strong><span>Peso</span></div>
+          <div class="metric"><strong>178</strong><span>Altezza</span></div>
+          <div class="metric"><strong>3x</strong><span>Settimana</span></div>
+        </div>
+
+        <article class="panel"><h2>Abbonamento</h2><p>Premium Fitness · attivo fino al 30/09/2026</p></article>
+        <article class="panel"><h2>Coach</h2><p>Marco · scheda aggiornata 3 giorni fa</p></article>
+      </section>
+
+      <nav class="tabbar" aria-label="App navigation">
+        <button class="active" data-tab="home"><span>⌂</span>Home</button>
+        <button data-tab="workout"><span>◉</span>Train</button>
+        <button data-tab="progress"><span>▤</span>Stats</button>
+        <button data-tab="coach"><span>▦</span>Coach</button>
+        <button data-tab="profile"><span>☻</span>Profile</button>
+      </nav>
+    </section>
+
+    <aside class="deck">
+      <div class="deck-label">Final Result Premium</div>
+      <h1>Maniago<br/>Fitness OS</h1>
+      <p>Prototipo premium completo e deploy-ready: app utente, area coach, editor scheda, allenamento guidato, progressi, calendario e recap sessione.</p>
+
+      <div class="deck-grid">
+        <button data-go="onboarding">Onboarding</button>
+        <button data-go="home">Home</button>
+        <button data-go="workout">Workout</button>
+        <button data-go="exercise">Exercise</button>
+        <button data-go="summary">Recap</button>
+        <button data-go="calendar">Calendar</button>
+        <button data-go="progress">Progress</button>
+        <button data-go="coach">Coach</button>
+        <button data-go="client">Client</button>
+        <button data-go="editor">Editor</button>
+      </div>
+
+      <div class="feature">
+        <b>01</b>
+        <span><strong>Professional look</strong><small>Stile Technogym/Apple: nero premium, font minimal, spazio e immagini grandi.</small></span>
+      </div>
+      <div class="feature">
+        <b>02</b>
+        <span><strong>Demo vendibile</strong><small>Non è solo UI: mostra un flusso completo per cliente e coach.</small></span>
+      </div>
+      <div class="feature">
+        <b>03</b>
+        <span><strong>Vercel-ready</strong><small>Puoi caricare questa cartella direttamente su Vercel o Netlify.</small></span>
+      </div>
+    </aside>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal">×</button>
+      <h2>Serie completata</h2>
+      <p>Il timer di recupero è partito automaticamente.</p>
+      <button class="primary" id="continueBtn">Continua</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
